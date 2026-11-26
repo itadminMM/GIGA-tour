@@ -1,0 +1,4 @@
+[{"name":"s2-overview","p":[330,-380,330],"t":[0,20,0],"lens":36,"exposure":0.0,"samples":32,"width":1600},
+ {"name":"s2-ext-research","p":[230,-200,60],"t":[150,-110,6],"lens":28,"exposure":0.0,"samples":32,"width":1280},
+ {"name":"s2-trees","p":[200,-190,8],"t":[230,-160,3],"lens":35,"exposure":0.0,"samples":32,"width":1280},
+ {"name":"s2-ctrl-final","p":[21.5,-173.0,8.70],"t":[8.0,-143.0,7.95],"lens":35,"exposure":-0.2,"samples":32,"width":1280}]

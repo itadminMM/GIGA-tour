@@ -1,0 +1,4 @@
+[{"name":"n2-rd-final","p":[124,-96,2.65],"t":[106,-80,1.9],"lens":35,"exposure":-0.12,"samples":32,"width":1280},
+ {"name":"n2-rd-back","p":[112,-82.5,2.4],"t":[110,-74.5,2.2],"lens":28,"exposure":-0.12,"samples":32,"width":1280},
+ {"name":"n2-rd-bench","p":[96.5,-87.5,2.3],"t":[93.0,-84.0,1.9],"lens":35,"exposure":-0.12,"samples":32,"width":1280},
+ {"name":"n2-rd-bench2","p":[106.0,-95.5,2.3],"t":[103.0,-92.0,1.9],"lens":35,"exposure":-0.12,"samples":32,"width":1280}]

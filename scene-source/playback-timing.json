@@ -1,0 +1,32 @@
+{
+  "chemical": {
+    "interiorStart": 0.7513,
+    "portalFrame": 143.5,
+    "source": "linear interpolation of rendered camera path at physical doorway"
+  },
+  "research": {
+    "interiorStart": 0.59488,
+    "portalFrame": 113.62,
+    "source": "linear interpolation of rendered camera path at physical doorway"
+  },
+  "quality": {
+    "interiorStart": 0.7072,
+    "portalFrame": 135.08,
+    "source": "linear interpolation of rendered camera path at physical doorway"
+  },
+  "people": {
+    "interiorStart": 0.75014,
+    "portalFrame": 143.28,
+    "source": "linear interpolation of rendered camera path at physical doorway"
+  },
+  "mechanical": {
+    "interiorStart": 0.69678,
+    "portalFrame": 133.08,
+    "source": "linear interpolation of rendered camera path at physical doorway"
+  },
+  "warehouse": {
+    "interiorStart": 0.74864,
+    "portalFrame": 142.99,
+    "source": "linear interpolation of rendered camera path at physical doorway"
+  }
+}

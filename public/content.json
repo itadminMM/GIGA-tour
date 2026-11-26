@@ -1,0 +1,72 @@
+{
+ "caption": "Giga Mines · Planned 40-acre campus",
+ "note": "Illustrative design",
+ "destinations": [
+  {
+   "id": "research",
+   "label": "R&D",
+   "subtitle": "From laboratory insight to industrial scale",
+   "description": "Laboratory development supports the recovery and refining of valuable battery materials. Explore a conceptual process-development laboratory.",
+   "capabilities": [
+    "Process development",
+    "Pilot experiments",
+    "Material characterization"
+   ]
+  },
+  {
+   "id": "quality",
+   "label": "QA/QC",
+   "subtitle": "Quality at every stage",
+   "description": "Sampling and analytical testing connect incoming feedstock, process control and refined material quality.",
+   "capabilities": [
+    "Feedstock sampling",
+    "Analytical testing",
+    "Product verification"
+   ]
+  },
+  {
+   "id": "people",
+   "label": "Operations & People",
+   "subtitle": "People behind the process",
+   "description": "A central operations environment brings together process monitoring, coordination and the people who run the campus.",
+   "capabilities": [
+    "Process monitoring",
+    "Operations coordination",
+    "Training and collaboration"
+   ]
+  },
+  {
+   "id": "mechanical",
+   "label": "Mechanical Processing",
+   "subtitle": "Preparing material for recovery",
+   "description": "Enclosed pre-processing areas illustrate the preparation and separation of battery materials before chemical recovery.",
+   "capabilities": [
+    "Feed preparation",
+    "Enclosed material handling",
+    "Physical separation"
+   ]
+  },
+  {
+   "id": "chemical",
+   "label": "Chemical Processing",
+   "subtitle": "Recover. Separate. Refine.",
+   "description": "MiniMines’ Hybrid Hydrometallurgy process is the technology reference for this conceptual refining hall and its connected process equipment.",
+   "capabilities": [
+    "HHM process development",
+    "Mineral recovery",
+    "Refining and process control"
+   ]
+  },
+  {
+   "id": "warehouse",
+   "label": "Warehousing",
+   "subtitle": "Connecting the material journey",
+   "description": "Dedicated receiving, storage and dispatch spaces connect the campus to its supply chain.",
+   "capabilities": [
+    "Receiving and traceability",
+    "Organized material storage",
+    "Dispatch and logistics"
+   ]
+  }
+ ]
+}

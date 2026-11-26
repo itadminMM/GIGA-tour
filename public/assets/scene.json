@@ -1,0 +1,298 @@
+{
+ "aspect": 1.7777777777777777,
+ "coverMinAspect": 1.15,
+ "overview": {
+  "small": "overview-1280.jpg",
+  "large": "overview-2560.jpg"
+ },
+ "overviewAlt": "Aerial view of the proposed Giga Mines campus at midday, with its six buildings labelled.",
+ "duration": 8,
+ "timing": {
+  "exteriorRate": 2,
+  "interiorRate": 1
+ },
+ "destinations": [
+  {
+   "id": "research",
+   "hotspot": {
+    "x": 0.518,
+    "y": 0.7912
+   },
+   "hall": [
+    [
+     0.4295,
+     0.7574
+    ],
+    [
+     0.4856,
+     0.6831
+    ],
+    [
+     0.6233,
+     0.8104
+    ],
+    [
+     0.6217,
+     0.8423
+    ],
+    [
+     0.5691,
+     0.9329
+    ],
+    [
+     0.4304,
+     0.7889
+    ]
+   ],
+   "interiorStart": 0.59488,
+   "interior": {
+    "small": "research-1280.jpg",
+    "large": "research-2560.jpg"
+   },
+   "enter": {
+    "small": "research-enter-720.mp4",
+    "large": "research-enter-1080.mp4"
+   },
+   "exit": {
+    "small": "research-exit-720.mp4",
+    "large": "research-exit-1080.mp4"
+   },
+   "alt": "Eye-level view inside the R&D laboratory: black-topped benches with stirrers, glassware and researcher PCs, pilot reactor rigs and composition screens along the back wall."
+  },
+  {
+   "id": "quality",
+   "hotspot": {
+    "x": 0.6049,
+    "y": 0.6625
+   },
+   "hall": [
+    [
+     0.5532,
+     0.698
+    ],
+    [
+     0.5538,
+     0.6675
+    ],
+    [
+     0.6002,
+     0.6023
+    ],
+    [
+     0.6617,
+     0.6517
+    ],
+    [
+     0.6598,
+     0.6819
+    ],
+    [
+     0.6153,
+     0.7534
+    ]
+   ],
+   "interiorStart": 0.7072,
+   "interior": {
+    "small": "quality-1280.jpg",
+    "large": "quality-2560.jpg"
+   },
+   "enter": {
+    "small": "quality-enter-720.mp4",
+    "large": "quality-enter-1080.mp4"
+   },
+   "exit": {
+    "small": "quality-exit-720.mp4",
+    "large": "quality-exit-1080.mp4"
+   },
+   "alt": "Eye-level view inside the QA/QC laboratory: sampling benches with analysers, PCs, microscopes, balances and an inset sink, an ICP-OES station and sample storage along the rear wall."
+  },
+  {
+   "id": "people",
+   "hotspot": {
+    "x": 0.3206,
+    "y": 0.7491
+   },
+   "hall": [
+    [
+     0.2287,
+     0.7264
+    ],
+    [
+     0.296,
+     0.6531
+    ],
+    [
+     0.4164,
+     0.7786
+    ],
+    [
+     0.4184,
+     0.8385
+    ],
+    [
+     0.3534,
+     0.9286
+    ],
+    [
+     0.2349,
+     0.7853
+    ]
+   ],
+   "interiorStart": 0.75014,
+   "interior": {
+    "small": "people-1280.jpg",
+    "large": "people-2560.jpg"
+   },
+   "enter": {
+    "small": "people-enter-720.mp4",
+    "large": "people-enter-1080.mp4"
+   },
+   "exit": {
+    "small": "people-exit-720.mp4",
+    "large": "people-exit-1080.mp4"
+   },
+   "alt": "Eye-level view inside the operations control room: three rows of operator consoles with process monitors facing a video wall of large status displays."
+  },
+  {
+   "id": "mechanical",
+   "hotspot": {
+    "x": 0.4045,
+    "y": 0.3761
+   },
+   "hall": [
+    [
+     0.2789,
+     0.3664
+    ],
+    [
+     0.3991,
+     0.2664
+    ],
+    [
+     0.552,
+     0.3691
+    ],
+    [
+     0.5511,
+     0.4171
+    ],
+    [
+     0.4367,
+     0.5466
+    ],
+    [
+     0.2826,
+     0.4144
+    ]
+   ],
+   "interiorStart": 0.69678,
+   "interior": {
+    "small": "mechanical-1280.jpg",
+    "large": "mechanical-2560.jpg"
+   },
+   "enter": {
+    "small": "mechanical-enter-720.mp4",
+    "large": "mechanical-enter-1080.mp4"
+   },
+   "exit": {
+    "small": "mechanical-exit-720.mp4",
+    "large": "mechanical-exit-1080.mp4"
+   },
+   "alt": "Eye-level view inside the mechanical processing hall: enclosed shredders and conveyors along a ducted extraction line, with bulk bags of black mass on pallets."
+  },
+  {
+   "id": "chemical",
+   "hotspot": {
+    "x": 0.6999,
+    "y": 0.3956
+   },
+   "hall": [
+    [
+     0.605,
+     0.4534
+    ],
+    [
+     0.6074,
+     0.3889
+    ],
+    [
+     0.701,
+     0.2792
+    ],
+    [
+     0.8307,
+     0.3514
+    ],
+    [
+     0.8236,
+     0.4143
+    ],
+    [
+     0.7398,
+     0.5482
+    ]
+   ],
+   "interiorStart": 0.7513,
+   "interior": {
+    "small": "chemical-1280.jpg",
+    "large": "chemical-2560.jpg"
+   },
+   "enter": {
+    "small": "chemical-enter-720.mp4",
+    "large": "chemical-enter-1080.mp4"
+   },
+   "exit": {
+    "small": "chemical-exit-720.mp4",
+    "large": "chemical-exit-1080.mp4"
+   },
+   "alt": "Eye-level view inside the chemical processing hall: stainless reaction vessels behind the Extraction Station, a marked bay of pilot filter presses."
+  },
+  {
+   "id": "warehouse",
+   "hotspot": {
+    "x": 0.2557,
+    "y": 0.5228
+   },
+   "hall": [
+    [
+     0.1287,
+     0.4991
+    ],
+    [
+     0.2453,
+     0.4014
+    ],
+    [
+     0.4014,
+     0.5377
+    ],
+    [
+     0.4029,
+     0.5797
+    ],
+    [
+     0.2882,
+     0.7089
+    ],
+    [
+     0.1342,
+     0.5403
+    ]
+   ],
+   "interiorStart": 0.74864,
+   "interior": {
+    "small": "warehouse-1280.jpg",
+    "large": "warehouse-2560.jpg"
+   },
+   "enter": {
+    "small": "warehouse-enter-720.mp4",
+    "large": "warehouse-enter-1080.mp4"
+   },
+   "exit": {
+    "small": "warehouse-exit-720.mp4",
+    "large": "warehouse-exit-1080.mp4"
+   },
+   "alt": "Eye-level view inside the warehouse: blue pallet racking with bulk bags and cartons, and a forklift carrying a one-tonne bag of black mass along the aisle."
+  }
+ ]
+}
